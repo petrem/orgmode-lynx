@@ -10,6 +10,8 @@ the current page's URL and title as an [Org-mode](https://orgmode.org/) link, or
 directly to Emacs via
 [org-protocol](https://orgmode.org/worg/org-contrib/org-protocol.html).
 
+![Screenshot with popup](/assets/Screenshot.png?raw=true "Screenshot with popup")
+
 ## Background
 
 When using Orgmode, it is useful to capture links to web pages in the format:
