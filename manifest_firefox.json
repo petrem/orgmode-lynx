@@ -1,8 +1,17 @@
 {
   "manifest_version": 2,
   "name": "Orgmode Lynx",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Copy the current page URL and title as an Org link",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "@extension-orgmode-lynx",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
 
   "permissions": [
     "activeTab",

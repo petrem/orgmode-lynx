@@ -35,3 +35,9 @@ cp "$ICON" "$CHROME_DIR/icons/icon.svg"
 echo "Build finished!"
 echo "Firefox build: $FIREFOX_DIR"
 echo "Chrome build: $CHROME_DIR"
+
+echo "Zipping Firefox build"
+pushd "$FIREFOX_DIR"
+zip -r -FS "../orgmode-lynx-extension.zip" *
+popd
+echo "Zipping finished!"

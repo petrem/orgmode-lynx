@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Orgmode Lynx",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Copy the current page URL and title as an Org link",
 
   "permissions": [
