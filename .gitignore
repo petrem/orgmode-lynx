@@ -1,0 +1,7 @@
+build/
+
+*.xpi
+*.zip
+
+.DS_Store
+*~
