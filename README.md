@@ -4,6 +4,8 @@
 ![Firefox](https://img.shields.io/badge/Firefox-Extension-orange?logo=firefox)
 ![Chrome](https://img.shields.io/badge/Chrome-Extension-green?logo=googlechrome)
 ![Manifest Version](https://img.shields.io/badge/Manifest-V2%20%2F%20V3-green)
+![Mozilla Add-on Version](https://img.shields.io/amo/v/orgmode-lynx)
+
 
 A minimal browser extension for Firefox and Chromium-based browsers that lets you copy
 the current page's URL and title as an [Org-mode](https://orgmode.org/) link, or send it
