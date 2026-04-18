@@ -49,6 +49,10 @@ The extension uses different manifest files for Firefox (Manifest V2) and Chrome
 
 ### Firefox
 
+This extension is
+[published](https://addons.mozilla.org/en-US/firefox/addon/orgmode-lynx/) in the Firefox
+addons registry so you can add it via [your extensions manager](about:addons).
+
 #### Temporary (for development/testing)
 
 1. Open Firefox and navigate to `about:debugging`.
